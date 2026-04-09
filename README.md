@@ -40,8 +40,8 @@ npm run dev
 ## 🔑 Environment Variables
 
 ```env
-VITE_SUPABASE_URL=your_url
-VITE_SUPABASE_ANON_KEY=your_key
+VITE_SUPABASE_URL=https://whxtddqucwgbaxbhtsze.supabase.co
+VITE_SUPABASE_KEY=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6IndoeHRkZHF1Y3dnYmF4Ymh0c3plIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDg2MTc0NjQsImV4cCI6MjA2NDE5MzQ2NH0.wbgQpR8cdgMzW_1EYGb5eBM4sy6cAm6LHj9isTW1j4o
 ```
 
 ---
