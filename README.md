@@ -29,7 +29,7 @@ It helps users organize their reading list, manage books and authors, and track 
 ## 🚀 Getting Started
 
 ```bash
-git clone https://github.com/your-username/inkwell](https://github.com/2DevKhaled/inkwell.git
+git clone https://github.com/2DevKhaled/inkwell.git
 cd inkwell
 npm install
 npm run dev
