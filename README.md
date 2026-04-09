@@ -1,12 +1,69 @@
-# React + Vite
+# 📚 Inkwell
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🧠 Overview
 
-Currently, two official plugins are available:
+Inkwell is a full-stack book tracking application built with React and Supabase.
+It helps users organize their reading list, manage books and authors, and track their reading progress with real-time updates.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## ✨ Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* ➕ Add books with author details
+* 📖 Track reading status (Read / Not Read)
+* 🗑 Delete books
+* 🔄 Real-time sync with Supabase
+* 🌙 Clean and minimal UI
+
+---
+
+## 🛠️ Tech Stack
+
+* React
+* Supabase
+* JavaScript (ES6+)
+* CSS / Tailwind
+
+---
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/your-username/inkwell](https://github.com/2DevKhaled/inkwell.git
+cd inkwell
+npm install
+npm run dev
+```
+
+---
+
+## 🔑 Environment Variables
+
+```env
+VITE_SUPABASE_URL=your_url
+VITE_SUPABASE_ANON_KEY=your_key
+```
+
+---
+
+## 📌 Key Concepts
+
+* CRUD operations with Supabase
+* Real-time database updates
+* Frontend & backend integration
+* State management with async data
+
+---
+
+## 🔮 Future Improvements
+
+* User authentication
+* Search & filtering
+* Book categories
+* Reading progress tracking
+
+---
+
+## 📄 License
+
+MIT License
